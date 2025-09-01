@@ -1,4 +1,4 @@
-### Disclaimer
+# Disclaimer
 Before you start reading please make sure you have read [this](https://github.com/CyberSteve777/EquipLib/wiki/Common-util-classes) wiki page about some common classes
 
 # EffectArmorSet
@@ -67,3 +67,21 @@ public class YourArmorSet extends FullEffectArmorSet {
 }
 ```
 
+Now, after you made your set, you want your armor items be a part of the set. To make this happen, simply implement your armor item class from `IEffectArmorItem` interface and defining `getEffectArmorSet` method. Here goes a little example:
+```java
+public class YourArmorItem extends ArmorItem implements IEffectArmorItem {
+    protected EffectArmorSet set; // decide accessibility on your own
+
+    public YourArmorItem(Holder<ArmorMaterial> material, Type type, Properties settings, EffectArmorSet set) {
+        super(material, type, settings);
+        this.set = set;
+    }
+
+    @Override
+    public EffectArmorSet getEffectArmorSet() {
+        return set;
+    }
+}
+```
+
+**Little advice**: initialize your armor sets before passing them to constructor of your armor items to avoid possible errors.
