@@ -1,4 +1,5 @@
 **Disclaimer**: Before you start reading please make sure you have read [this](https://github.com/CyberSteve777/EquipLib/wiki/Common-util-classes) and [this](https://github.com/CyberSteve777/EquipLib/wiki/Armor-Sets) wiki pages.
+
 **Disclaimer 2**: This page very likely will be updated in future, since the base interface provides only 2 methods at the moment of writing. Stay tuned for updates!
 
 
