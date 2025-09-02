@@ -19,4 +19,4 @@ dependencies {
 
 for version `equipLibVer` check modrinth or curseforge page, the format is `<lib version>+mc<minecraft version>`
 
-The wiki is currently for minecraft version: 1.21(.1)
+The wiki is currently for minecraft version: `1.21(.1)`
