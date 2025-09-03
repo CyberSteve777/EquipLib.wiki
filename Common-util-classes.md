@@ -12,3 +12,5 @@ There are two ways of creating `EffectList`:
     - `addEffect(Holder<MobEffect> effect, int duration, int amplifier, boolean ambient, boolean showParticles, boolean showIcon)`: creates `EffectMeta` from passed arguments and calls `Builder.addEffectWithMeta(Holder<MobEffect> effect, EffectMeta meta)` to put it in list.
     - `addInfiniteEffect(Holder<MobEffect> effect, int amplifier, boolean ambient, boolean showParticles, boolean showIcon)`: calls method above with arguments that are passed to the method and duration being equal to `MobEffectInstance.INFINITE_DURATION`, which is `-1` for now
     - `addFromMobEffectInstance(MobEffectInstance instance)`: deserializes passed MobEffectInstance and puts its effect into list with `EffectMeta` created from the instance content
+
+After creating the list, access the elements via `.data()` method (returns `ConcurrentHashMap`), or edit some data via `setNewMetaForEffect(Holder<MobEffect> effect, EffectMeta meta)`, or remove effect from list via `removeEffect(Holder<MobEffect> effect)`
